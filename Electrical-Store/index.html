@@ -1,0 +1,1297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b3d91">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⚡%3C/text%3E%3C/svg%3E">
+  <meta name="description" content="Buy electrical tools and book home appliance repair services.">
+  <title>VoltPro | Electrical Tools & Appliance Repair</title>
+    <link rel="preload" as="image" href="repair image.jpeg" fetchpriority="high">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <noscript><p class="noscript-note">This website needs JavaScript to run the shop, cart and booking forms. Please turn JavaScript on in your browser.</p></noscript>
+
+  <header class="site-header" id="home">
+
+    <section class="top-bar" aria-label="Contact information">
+      <p>
+        <a href="mailto:info@voltpro.com">info@voltpro.com</a>
+      </p>
+      <p>
+        <a href="tel:+2340000000000">+234 000 000 0000</a>
+      </p>
+    </section>
+
+    <section class="main-bar">
+      <a href="#home" class="logo">Volt<span>Pro</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+        ☰
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#technicians">Technicians</a></li>
+          <li><a href="#book">Book Now</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+        🛒 Cart <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </section>
+
+  </header>
+
+    <main id="main" tabindex="-1">
+
+    <section class="hero" id="hero" data-nav="home" aria-labelledby="hero-title">
+      <h1 id="hero-title">Quality Electrical Tools <span>&amp;</span> Trusted Appliance Repair</h1>
+      <p>Shop professional electrical tools, or book a skilled technician to repair your home appliances, either picked up from you or fixed at your door.</p>
+
+      <p class="hero-actions">
+        <a href="#shop" class="btn btn-primary">Shop Tools</a>
+        <a href="#book" class="btn btn-outline">Book a Repair</a>
+      </p>
+
+      <ul class="hero-points">
+        <li>✔ Genuine electrical tools</li>
+        <li>✔ Verified technicians</li>
+        <li>✔ Pick-up or home service</li>
+      </ul>
+    </section>
+
+    <section class="section" id="categories" data-nav="shop" aria-labelledby="categories-title">
+      <h2 class="section-title" id="categories-title">Shop by Category</h2>
+      <p class="section-subtitle">Pick a category to find what you need.</p>
+
+            <ul class="category-grid">
+        <li>
+          <a href="#shop" class="category-card" data-category="hand-tools">
+            <img src="images/CATEGORIES/hand tool.jpeg" alt="" width="600" height="450" loading="lazy">
+            <span class="category-name">Hand Tools</span>
+          </a>
+        </li>
+        <li>
+          <a href="#shop" class="category-card" data-category="power-tools">
+            <img src="images/CATEGORIES/power tool.jpeg" alt="" width="600" height="450" loading="lazy">
+            <span class="category-name">Power Tools</span>
+          </a>
+        </li>
+        <li>
+          <a href="#shop" class="category-card" data-category="cables-wires">
+            <img src="images/CATEGORIES/cables & wires.jpeg" alt="" width="600" height="450" loading="lazy">
+            <span class="category-name">Cables &amp; Wires</span>
+          </a>
+        </li>
+        <li>
+          <a href="#shop" class="category-card" data-category="switches-sockets">
+            <img src="images/CATEGORIES/switches & sockets.jpeg" alt="" width="600" height="450" loading="lazy">
+            <span class="category-name">Switches &amp; Sockets</span>
+          </a>
+        </li>
+        <li>
+          <a href="#shop" class="category-card" data-category="lighting">
+            <img src="images/CATEGORIES/lighting.jpeg" alt="" width="600" height="450" loading="lazy">
+            <span class="category-name">Lighting</span>
+          </a>
+        </li>
+        <li>
+          <a href="#shop" class="category-card" data-category="circuit-protection">
+            <img src="images/CATEGORIES/circuit protector.jpeg" alt="" width="600" height="450" loading="lazy">
+            <span class="category-name">Circuit Protection</span>
+          </a>
+        </li>
+        <li>
+          <a href="#shop" class="category-card" data-category="testing-tools">
+            <img src="images/CATEGORIES/testing.jpeg" alt="" width="600" height="450" loading="lazy">
+            <span class="category-name">Testing &amp; Measuring</span>
+          </a>
+        </li>
+        <li>
+          <a href="#shop" class="category-card" data-category="safety-gear">
+            <img src="images/CATEGORIES/safety gear.jpeg" alt="" width="600" height="450" loading="lazy">
+            <span class="category-name">Safety Gear</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- TEMPORARY placeholders: each one is replaced in a later step -->
+        <section class="section" id="services" data-nav="services" aria-labelledby="services-title">
+      <h2 class="section-title" id="services-title">Appliance Repair Services</h2>
+      <p class="section-subtitle">We repair most home appliances. Send yours in for pick-up, or have a technician fix it at your door.</p>
+
+      <ol class="steps">
+        <li><strong>Choose</strong><span>Pick the service and, if you like, a technician.</span></li>
+        <li><strong>Book</strong><span>Choose pick-up or home visit and fill the short form.</span></li>
+        <li><strong>Pay &amp; relax</strong><span>Pay securely online and get your appliance fixed.</span></li>
+      </ol>
+
+            <ul class="service-grid" id="serviceGrid">
+
+        <li class="service-item" data-service-id="1">
+          <article class="service-card">
+            <figure class="service-image">
+              <img src="IMAGES/SERVICES/freezer repair.jpeg" alt="Refrigerator and freezer repair" width="600" height="400" loading="lazy">
+            </figure>
+            <h3>Refrigerator &amp; Freezer Repair</h3>
+            <p class="service-desc">Not cooling, leaking, noisy or tripping? We diagnose and fix it.</p>
+            <ul class="mode-list" aria-label="Available options">
+              <li>Pick-up &amp; repair</li>
+              <li>Home service</li>
+            </ul>
+            <footer class="service-footer">
+              <p class="service-price">From <strong>₦8,000</strong></p>
+              <a href="#book" class="btn btn-primary btn-small book-service-btn" data-service-id="1">Book Now</a>
+            </footer>
+          </article>
+        </li>
+
+        <li class="service-item" data-service-id="2">
+          <article class="service-card">
+            <figure class="service-image">
+              <img src="IMAGES/SERVICES/air condition repair.jpeg" alt="Air conditioner repair and servicing" width="600" height="400" loading="lazy">
+            </figure>
+            <h3>Air Conditioner Repair &amp; Servicing</h3>
+            <p class="service-desc">Gas refill, cleaning, faulty compressor and general servicing.</p>
+            <ul class="mode-list" aria-label="Available options">
+              <li>Home service</li>
+            </ul>
+            <footer class="service-footer">
+              <p class="service-price">From <strong>₦10,000</strong></p>
+              <a href="#book" class="btn btn-primary btn-small book-service-btn" data-service-id="2">Book Now</a>
+            </footer>
+          </article>
+        </li>
+
+        <li class="service-item" data-service-id="3">
+          <article class="service-card">
+            <figure class="service-image">
+              <img src="IMAGES/SERVICES/washing machine reapir.jpeg" alt="Washing machine repair" width="600" height="400" loading="lazy">
+            </figure>
+            <h3>Washing Machine Repair</h3>
+            <p class="service-desc">Drum, drainage, motor and control board problems.</p>
+            <ul class="mode-list" aria-label="Available options">
+              <li>Pick-up &amp; repair</li>
+              <li>Home service</li>
+            </ul>
+            <footer class="service-footer">
+              <p class="service-price">From <strong>₦7,000</strong></p>
+              <a href="#book" class="btn btn-primary btn-small book-service-btn" data-service-id="3">Book Now</a>
+            </footer>
+          </article>
+        </li>
+
+        <li class="service-item" data-service-id="4">
+          <article class="service-card">
+            <figure class="service-image">
+              <img src="IMAGES/SERVICES/teelvision repair.jpeg" alt="Television and home theatre repair" width="600" height="400" loading="lazy">
+            </figure>
+            <h3>Television &amp; Home Theatre Repair</h3>
+            <p class="service-desc">No picture, no sound, broken screen or power faults.</p>
+            <ul class="mode-list" aria-label="Available options">
+              <li>Pick-up &amp; repair</li>
+              <li>Home service</li>
+            </ul>
+            <footer class="service-footer">
+              <p class="service-price">From <strong>₦5,000</strong></p>
+              <a href="#book" class="btn btn-primary btn-small book-service-btn" data-service-id="4">Book Now</a>
+            </footer>
+          </article>
+        </li>
+
+        <li class="service-item" data-service-id="5">
+          <article class="service-card">
+            <figure class="service-image">
+              <img src="IMAGES/SERVICES/microwave repair.jpeg" alt="Microwave and oven repair" width="600" height="400" loading="lazy">
+            </figure>
+            <h3>Microwave &amp; Oven Repair</h3>
+            <p class="service-desc">Not heating, sparking or control panel issues.</p>
+            <ul class="mode-list" aria-label="Available options">
+              <li>Pick-up &amp; repair</li>
+              <li>Home service</li>
+            </ul>
+            <footer class="service-footer">
+              <p class="service-price">From <strong>₦4,500</strong></p>
+              <a href="#book" class="btn btn-primary btn-small book-service-btn" data-service-id="5">Book Now</a>
+            </footer>
+          </article>
+        </li>
+
+        <li class="service-item" data-service-id="6">
+          <article class="service-card">
+            <figure class="service-image">
+              <img src="IMAGES/SERVICES/generator repair.jpeg" alt="Generator servicing and repair" width="600" height="400" loading="lazy">
+            </figure>
+            <h3>Generator Servicing &amp; Repair</h3>
+            <p class="service-desc">Servicing, starting problems and power output faults.</p>
+            <ul class="mode-list" aria-label="Available options">
+              <li>Pick-up &amp; repair</li>
+              <li>Home service</li>
+            </ul>
+            <footer class="service-footer">
+              <p class="service-price">From <strong>₦12,000</strong></p>
+              <a href="#book" class="btn btn-primary btn-small book-service-btn" data-service-id="6">Book Now</a>
+            </footer>
+          </article>
+        </li>
+
+        <li class="service-item" data-service-id="7">
+          <article class="service-card">
+            <figure class="service-image">
+              <img src="IMAGES/SERVICES/fan & iron repair.jpeg" alt="Fans, irons and small appliance repair" width="600" height="400" loading="lazy">
+            </figure>
+            <h3>Fans, Irons &amp; Small Appliances</h3>
+            <p class="service-desc">Quick fixes for everyday household appliances.</p>
+            <ul class="mode-list" aria-label="Available options">
+              <li>Pick-up &amp; repair</li>
+              <li>Home service</li>
+            </ul>
+            <footer class="service-footer">
+              <p class="service-price">From <strong>₦3,000</strong></p>
+              <a href="#book" class="btn btn-primary btn-small book-service-btn" data-service-id="7">Book Now</a>
+            </footer>
+          </article>
+        </li>
+
+        <li class="service-item" data-service-id="8">
+          <article class="service-card">
+            <figure class="service-image">
+              <img src="IMAGES/SERVICES/house wiring installation.jpeg" alt="House wiring and electrical installation" width="600" height="400" loading="lazy">
+            </figure>
+            <h3>House Wiring &amp; Electrical Installation</h3>
+            <p class="service-desc">New installations, rewiring, fault finding and fittings.</p>
+            <ul class="mode-list" aria-label="Available options">
+              <li>Home service</li>
+            </ul>
+            <footer class="service-footer">
+              <p class="service-price">From <strong>₦15,000</strong></p>
+              <a href="#book" class="btn btn-primary btn-small book-service-btn" data-service-id="8">Book Now</a>
+            </footer>
+          </article>
+        </li>
+
+      </ul>
+
+      <p class="price-note">Prices are starting prices. The final cost is confirmed after the technician inspects the appliance.</p>
+    </section>
+
+    <section class="section" id="technicians" data-nav="technicians" aria-labelledby="technicians-title">
+      <h2 class="section-title" id="technicians-title">Our Technicians &amp; Apprentices</h2>
+      <p class="section-subtitle">Experienced technicians and apprentices who work under their supervision. Choose who you would like to book.</p>
+
+      <nav class="filter-bar" aria-label="Filter technicians">
+        <button type="button" class="tech-filter-btn active" data-role="all" aria-pressed="true">All</button>
+        <button type="button" class="tech-filter-btn" data-role="technician" aria-pressed="false">Technicians</button>
+        <button type="button" class="tech-filter-btn" data-role="apprentice" aria-pressed="false">Apprentices</button>
+      </nav>
+
+      <p class="result-count" id="techCount" aria-live="polite"></p>
+
+      <ul class="tech-grid" id="techGrid"></ul>
+    </section>
+
+        <section class="section" id="book" data-nav="book" aria-labelledby="book-title">
+      <h2 class="section-title" id="book-title">Book a Service</h2>
+      <p class="section-subtitle">Tell us what needs fixing, choose pick-up or a home visit, and pick a time that suits you.</p>
+
+      <p class="selection-summary" id="selectionSummary" aria-live="polite"></p>
+      <button type="button" class="link-btn selection-clear" id="clearSelection" hidden>Clear selection</button>
+
+      <form class="booking-form" id="bookingForm" novalidate>
+
+        <!-- 1. Service -->
+        <fieldset>
+          <legend>1. Choose your service</legend>
+
+          <p class="field full">
+            <label for="bookService">Service</label>
+            <select id="bookService" name="service" required aria-describedby="serviceHint error-service"></select>
+            <small class="field-hint" id="serviceHint"></small>
+            <small class="field-error" id="error-service"></small>
+          </p>
+
+          <p class="field full">
+            <label for="bookTech">Technician (optional)</label>
+            <select id="bookTech" name="tech"></select>
+            <small class="field-hint">Only available technicians who handle your chosen service are listed.</small>
+          </p>
+
+          <fieldset class="option-set full" aria-describedby="error-mode">
+            <legend>How would you like it done?</legend>
+            <label class="option-card">
+              <input type="radio" name="mode" value="pickup">
+              <span><strong>Pick-up &amp; repair</strong>We collect the appliance, repair it and bring it back to you.</span>
+            </label>
+            <label class="option-card">
+              <input type="radio" name="mode" value="home">
+              <span><strong>Home service</strong>A technician comes to your home and fixes it there.</span>
+            </label>
+            <small class="field-error full" id="error-mode"></small>
+          </fieldset>
+        </fieldset>
+
+        <!-- 2. Appliance -->
+        <fieldset>
+          <legend>2. About the appliance</legend>
+
+          <p class="field full">
+            <label for="bookAppliance">Appliance brand and model</label>
+            <input type="text" id="bookAppliance" name="appliance" placeholder="e.g. LG 8kg washing machine" autocomplete="off" aria-describedby="error-appliance">
+            <small class="field-error" id="error-appliance"></small>
+          </p>
+
+          <p class="field full">
+            <label for="bookProblem">What is wrong with it?</label>
+            <textarea id="bookProblem" name="problem" rows="4" maxlength="500" placeholder="Describe the fault, e.g. it powers on but the drum does not spin." aria-describedby="error-problem"></textarea>
+            <small class="field-error" id="error-problem"></small>
+          </p>
+        </fieldset>
+
+        <!-- 3. Schedule -->
+        <fieldset>
+          <legend>3. Choose a date and time</legend>
+
+          <p class="field">
+            <label for="bookDate">Preferred date</label>
+            <input type="date" id="bookDate" name="date" aria-describedby="error-date">
+            <small class="field-error" id="error-date"></small>
+          </p>
+
+          <p class="field">
+            <label for="bookSlot">Time slot</label>
+            <select id="bookSlot" name="slot" aria-describedby="error-slot">
+              <option value="">Select a time slot</option>
+              <option value="morning">Morning (8am – 12pm)</option>
+              <option value="afternoon">Afternoon (12pm – 4pm)</option>
+              <option value="evening">Evening (4pm – 7pm)</option>
+            </select>
+            <small class="field-error" id="error-slot"></small>
+          </p>
+        </fieldset>
+
+        <!-- 4. Address (hidden until pick-up or home is chosen) -->
+        <fieldset id="addressSet" hidden>
+          <legend id="addressLegend">Address</legend>
+          <p class="field-hint full" id="addressHelp"></p>
+
+          <p class="field full">
+            <label for="bookStreet">Street address</label>
+            <input type="text" id="bookStreet" name="street" autocomplete="street-address" placeholder="House number and street" aria-describedby="error-street">
+            <small class="field-error" id="error-street"></small>
+          </p>
+
+          <p class="field">
+            <label for="bookArea">Area / City</label>
+            <input type="text" id="bookArea" name="area" autocomplete="address-level2" placeholder="e.g. Bodija, Ibadan" aria-describedby="error-area">
+            <small class="field-error" id="error-area"></small>
+          </p>
+
+          <p class="field">
+            <label for="bookLandmark">Nearest landmark (optional)</label>
+            <input type="text" id="bookLandmark" name="landmark" placeholder="e.g. Opposite the petrol station">
+          </p>
+        </fieldset>
+
+        <!-- 5. Contact -->
+        <fieldset>
+          <legend>4. Your contact details</legend>
+
+          <p class="field full">
+            <label for="bookName">Full name</label>
+            <input type="text" id="bookName" name="fullName" autocomplete="name" aria-describedby="error-fullName">
+            <small class="field-error" id="error-fullName"></small>
+          </p>
+
+          <p class="field">
+            <label for="bookPhone">Phone number</label>
+            <input type="tel" id="bookPhone" name="phone" inputmode="tel" autocomplete="tel" placeholder="e.g. 0803 123 4567" aria-describedby="error-phone">
+            <small class="field-error" id="error-phone"></small>
+          </p>
+
+          <p class="field">
+            <label for="bookEmail">Email address</label>
+            <input type="email" id="bookEmail" name="email" autocomplete="email" placeholder="you@example.com" aria-describedby="error-email">
+            <small class="field-error" id="error-email"></small>
+          </p>
+
+          <p class="field full">
+            <label class="check">
+              <input type="checkbox" name="agree" aria-describedby="error-agree">
+              I understand the final price is confirmed after the technician inspects the appliance.
+            </label>
+            <small class="field-error" id="error-agree"></small>
+          </p>
+        </fieldset>
+
+        <p class="form-actions">
+          <button type="submit" class="btn btn-primary">Confirm Booking</button>
+          <button type="button" class="link-btn" id="resetFormBtn">Reset form</button>
+        </p>
+
+      </form>
+
+      <!-- Confirmation (shown after a successful booking) -->
+      <article class="booking-success" id="bookingSuccess" aria-labelledby="successTitle" hidden>
+        <p class="success-icon" aria-hidden="true">✓</p>
+        <h3 id="successTitle" tabindex="-1">Booking received!</h3>
+        <p>Your reference number is <strong id="successRef"></strong>. Please keep it safe.</p>
+        <dl class="summary-list" id="successDetails"></dl>
+        <p class="success-note" id="successNote">Complete your payment to secure your slot. A technician will contact you to confirm the visit.</p>
+        <p class="success-actions">
+          <button type="button" class="btn btn-primary" id="payBookingBtn">Proceed to Payment</button>
+          <button type="button" class="btn btn-outline-dark" id="newBookingBtn">Book Another Service</button>
+        </p>
+      </article>
+
+            <details class="pay-lookup" id="payLookup">
+        <summary>Already booked? Pay for your booking</summary>
+        <form id="payLookupForm" novalidate>
+          <p class="field">
+            <label for="lookupRef">Booking reference</label>
+            <input type="text" id="lookupRef" name="lookupRef" placeholder="e.g. VP-K3M9QX" autocomplete="off" aria-describedby="lookup-error">
+            <small class="field-error" id="lookup-error"></small>
+          </p>
+          <button type="submit" class="btn btn-primary btn-small">Find &amp; Pay</button>
+        </form>
+      </details>
+
+    </section>
+
+        <section class="section" id="shop" data-nav="shop" aria-labelledby="shop-title">
+      <h2 class="section-title" id="shop-title">Shop Electrical Tools</h2>
+      <p class="section-subtitle">Genuine tools and materials for professionals and homes.</p>
+
+      <form class="shop-search" id="shopSearchForm" role="search">
+        <label for="searchInput" class="visually-hidden">Search products</label>
+        <input type="search" id="searchInput" placeholder="Search e.g. drill, cable, socket..." autocomplete="off">
+      </form>
+
+      <nav class="filter-bar" aria-label="Product categories">
+        <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-btn" data-filter="hand-tools" aria-pressed="false">Hand Tools</button>
+        <button type="button" class="filter-btn" data-filter="power-tools" aria-pressed="false">Power Tools</button>
+        <button type="button" class="filter-btn" data-filter="cables-wires" aria-pressed="false">Cables &amp; Wires</button>
+        <button type="button" class="filter-btn" data-filter="switches-sockets" aria-pressed="false">Switches &amp; Sockets</button>
+        <button type="button" class="filter-btn" data-filter="lighting" aria-pressed="false">Lighting</button>
+        <button type="button" class="filter-btn" data-filter="circuit-protection" aria-pressed="false">Circuit Protection</button>
+        <button type="button" class="filter-btn" data-filter="testing-tools" aria-pressed="false">Testing &amp; Measuring</button>
+        <button type="button" class="filter-btn" data-filter="safety-gear" aria-pressed="false">Safety Gear</button>
+      </nav>
+
+      <p class="result-count" id="resultCount" aria-live="polite"></p>
+
+            <ul class="product-grid" id="productGrid">
+
+        <!-- ===== HAND TOOLS ===== -->
+        <li class="product-item" data-id="1" data-category="hand-tools" data-price="8500">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/HAND TOOL/insulated screw driver.jpeg" alt="Insulated Screwdriver Set (6 pcs)" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Hand Tools</p>
+            <h3>Insulated Screwdriver Set (6 pcs)</h3>
+            <p class="product-desc">Insulated handles for safer electrical work.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦8,500</strong>
+              <button type="button" class="add-btn" data-id="1">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <li class="product-item" data-id="2" data-category="hand-tools" data-price="4500">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/HAND TOOL/wire stripper.jpeg" alt="Wire Stripper &amp; Cutter" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Hand Tools</p>
+            <h3>Wire Stripper &amp; Cutter</h3>
+            <p class="product-desc">Strips and cuts copper wire cleanly.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦4,500</strong>
+              <button type="button" class="add-btn" data-id="2">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <li class="product-item" data-id="3" data-category="hand-tools" data-price="3800">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/HAND TOOL/long nose plier.jpeg" alt="Long Nose Pliers" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Hand Tools</p>
+            <h3>Long Nose Pliers</h3>
+            <p class="product-desc">Ideal for bending and holding small wires.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦3,800</strong>
+              <button type="button" class="add-btn" data-id="3">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <li class="product-item" data-id="4" data-category="hand-tools" data-price="4200">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/HAND TOOL/combination pliers.jpeg" alt="Combination Pliers" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Hand Tools</p>
+            <h3>Combination Pliers</h3>
+            <p class="product-desc">Grips, twists and cuts in one tool.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦4,200</strong>
+              <button type="button" class="add-btn" data-id="4">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <!-- ===== POWER TOOLS ===== -->
+        <li class="product-item" data-id="5" data-category="power-tools" data-price="38500">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/POWER TOOLS/cordless drill.jpeg" alt="Cordless Drill 18V" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Power Tools</p>
+            <h3>Cordless Drill 18V</h3>
+            <p class="product-desc">Rechargeable drill with two speed settings.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦38,500</strong>
+              <button type="button" class="add-btn" data-id="5">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <li class="product-item" data-id="6" data-category="power-tools" data-price="65000">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/POWER TOOLS/rotatory hammer drill.jpeg" alt="Rotary Hammer Drill" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Power Tools</p>
+            <h3>Rotary Hammer Drill</h3>
+            <p class="product-desc">Heavy-duty drilling in concrete and walls.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦65,000</strong>
+              <button type="button" class="add-btn" data-id="6">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <li class="product-item" data-id="7" data-category="power-tools" data-price="28000">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/POWER TOOLS/angle grinder.jpeg" alt="Angle Grinder 115mm" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Power Tools</p>
+            <h3>Angle Grinder 115mm</h3>
+            <p class="product-desc">Cuts and grinds metal and tiles.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦28,000</strong>
+              <button type="button" class="add-btn" data-id="7">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <li class="product-item" data-id="8" data-category="power-tools" data-price="22000">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/POWER TOOLS/heat gun.jpeg" alt="Heat Gun 2000W" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Power Tools</p>
+            <h3>Heat Gun 2000W</h3>
+            <p class="product-desc">For heat-shrink tubing and soldering prep.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦22,000</strong>
+              <button type="button" class="add-btn" data-id="8">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <!-- ===== CABLES & WIRES ===== -->
+        <li class="product-item" data-id="9" data-category="cables-wires" data-price="48000">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/CABLES & WIRES/2.5mm copper wire.jpeg" alt="2.5mm Copper Wire (100m coil)" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Cables &amp; Wires</p>
+            <h3>2.5mm Copper Wire (100m coil)</h3>
+            <p class="product-desc">Suitable for sockets and power circuits.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦48,000</strong>
+              <button type="button" class="add-btn" data-id="9">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <li class="product-item" data-id="10" data-category="cables-wires" data-price="32000">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/CABLES & WIRES/1.5mm copper wire.jpeg" alt="1.5mm Copper Wire (100m coil)" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Cables &amp; Wires</p>
+            <h3>1.5mm Copper Wire (100m coil)</h3>
+            <p class="product-desc">Suitable for lighting circuits.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦32,000</strong>
+              <button type="button" class="add-btn" data-id="10">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <li class="product-item" data-id="11" data-category="cables-wires" data-price="9500">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/CABLES & WIRES/extension cord.jpeg" alt="Extension Cord 5m (4-Way)" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Cables &amp; Wires</p>
+            <h3>Extension Cord 5m (4-Way)</h3>
+            <p class="product-desc">Four sockets on a 5 metre cable.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦9,500</strong>
+              <button type="button" class="add-btn" data-id="11">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <li class="product-item" data-id="12" data-category="cables-wires" data-price="1800">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/CABLES & WIRES/cable ties.jpeg" alt="Cable Ties (100 pcs)" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Cables &amp; Wires</p>
+            <h3>Cable Ties (100 pcs)</h3>
+            <p class="product-desc">Keeps wiring tidy and secure.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦1,800</strong>
+              <button type="button" class="add-btn" data-id="12">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <!-- ===== SWITCHES & SOCKETS ===== -->
+        <li class="product-item" data-id="13" data-category="switches-sockets" data-price="1200">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/SWITCHES & SOCKETS/1-gang light switch.jpeg" alt="1-Gang Light Switch" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Switches &amp; Sockets</p>
+            <h3>1-Gang Light Switch</h3>
+            <p class="product-desc">Standard single switch for one light.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦1,200</strong>
+              <button type="button" class="add-btn" data-id="13">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <li class="product-item" data-id="14" data-category="switches-sockets" data-price="1800">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/SWITCHES & SOCKETS/2 gang light switch.jpeg" alt="2-Gang Light Switch" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Switches &amp; Sockets</p>
+            <h3>2-Gang Light Switch</h3>
+            <p class="product-desc">Controls two lights from one plate.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦1,800</strong>
+              <button type="button" class="add-btn" data-id="14">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <li class="product-item" data-id="15" data-category="switches-sockets" data-price="3500">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/SWITCHES & SOCKETS/double outlet.jpeg" alt="13A Double Socket Outlet" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Switches &amp; Sockets</p>
+            <h3>13A Double Socket Outlet</h3>
+            <p class="product-desc">Two outlets with a durable faceplate.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦3,500</strong>
+              <button type="button" class="add-btn" data-id="15">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <li class="product-item" data-id="16" data-category="switches-sockets" data-price="5500">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/SWITCHES & SOCKETS/dimmer switch.jpeg" alt="Dimmer Switch" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Switches &amp; Sockets</p>
+            <h3>Dimmer Switch</h3>
+            <p class="product-desc">Adjust the brightness of compatible lights.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦5,500</strong>
+              <button type="button" class="add-btn" data-id="16">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <!-- ===== LIGHTING ===== -->
+        <li class="product-item" data-id="17" data-category="lighting" data-price="4800">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/LIGHTING/LED Bulb 12W.jpeg" alt="LED Bulb 12W (Pack of 4)" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Lighting</p>
+            <h3>LED Bulb 12W (Pack of 4)</h3>
+            <p class="product-desc">Bright, energy-saving household bulbs.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦4,800</strong>
+              <button type="button" class="add-btn" data-id="17">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <li class="product-item" data-id="18" data-category="lighting" data-price="6500">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/LIGHTING/LED Panel Light.jpeg" alt="LED Panel Light 18W" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Lighting</p>
+            <h3>LED Panel Light 18W</h3>
+            <p class="product-desc">Slim ceiling light with even brightness.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦6,500</strong>
+              <button type="button" class="add-btn" data-id="18">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <li class="product-item" data-id="19" data-category="lighting" data-price="12000">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/LIGHTING/LED Flood Light.jpeg" alt="LED Flood Light 50W" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Lighting</p>
+            <h3>LED Flood Light 50W</h3>
+            <p class="product-desc">Outdoor light for compounds and gates.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦12,000</strong>
+              <button type="button" class="add-btn" data-id="19">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <li class="product-item" data-id="20" data-category="lighting" data-price="9000">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/LIGHTING/Rechargeable Emergency Lamp.jpeg" alt="Rechargeable Emergency Lamp" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Lighting</p>
+            <h3>Rechargeable Emergency Lamp</h3>
+            <p class="product-desc">Keeps lighting when power goes out.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦9,000</strong>
+              <button type="button" class="add-btn" data-id="20">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <!-- ===== CIRCUIT PROTECTION ===== -->
+        <li class="product-item" data-id="21" data-category="circuit-protection" data-price="3200">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/CIRCUIT PROTECTION/Circuit Breaker.jpeg" alt="Circuit Breaker 20A" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Circuit Protection</p>
+            <h3>Circuit Breaker 20A</h3>
+            <p class="product-desc">Protects circuits from overload.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦3,200</strong>
+              <button type="button" class="add-btn" data-id="21">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <li class="product-item" data-id="22" data-category="circuit-protection" data-price="14500">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/CIRCUIT PROTECTION/Distribution Board.jpeg" alt="Distribution Board 8-Way" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Circuit Protection</p>
+            <h3>Distribution Board 8-Way</h3>
+            <p class="product-desc">Houses breakers for a small home or shop.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦14,500</strong>
+              <button type="button" class="add-btn" data-id="22">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <li class="product-item" data-id="23" data-category="circuit-protection" data-price="7500">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/CIRCUIT PROTECTION/Surge Protector Strip.jpeg" alt="Surge Protector Strip" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Circuit Protection</p>
+            <h3>Surge Protector Strip</h3>
+            <p class="product-desc">Protects electronics from power spikes.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦7,500</strong>
+              <button type="button" class="add-btn" data-id="23">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <li class="product-item" data-id="24" data-category="circuit-protection" data-price="9800">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/CIRCUIT PROTECTION/Changeover Switch.jpeg" alt="Changeover Switch 63A" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Circuit Protection</p>
+            <h3>Changeover Switch 63A</h3>
+            <p class="product-desc">Switch between mains and generator safely.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦9,800</strong>
+              <button type="button" class="add-btn" data-id="24">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <!-- ===== TESTING & MEASURING ===== -->
+        <li class="product-item" data-id="25" data-category="testing-tools" data-price="12500">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/TESTING AND MEASURING/Digital Multimeter.jpeg" alt="Digital Multimeter" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Testing &amp; Measuring</p>
+            <h3>Digital Multimeter</h3>
+            <p class="product-desc">Measures voltage, current and resistance.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦12,500</strong>
+              <button type="button" class="add-btn" data-id="25">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <li class="product-item" data-id="26" data-category="testing-tools" data-price="24000">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/TESTING AND MEASURING/Clamp Meter.jpeg" alt="Clamp Meter" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Testing &amp; Measuring</p>
+            <h3>Clamp Meter</h3>
+            <p class="product-desc">Measures current without cutting the wire.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦24,000</strong>
+              <button type="button" class="add-btn" data-id="26">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <li class="product-item" data-id="27" data-category="testing-tools" data-price="5500">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/TESTING AND MEASURING/Non-Contact Voltage Tester.jpeg" alt="Non-Contact Voltage Tester" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Testing &amp; Measuring</p>
+            <h3>Non-Contact Voltage Tester</h3>
+            <p class="product-desc">Detects live wires without touching them.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦5,500</strong>
+              <button type="button" class="add-btn" data-id="27">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <li class="product-item" data-id="28" data-category="testing-tools" data-price="4000">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/TESTING AND MEASURING/Socket Tester Plug.jpeg" alt="Socket Tester Plug" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Testing &amp; Measuring</p>
+            <h3>Socket Tester Plug</h3>
+            <p class="product-desc">Checks if a socket is wired correctly.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦4,000</strong>
+              <button type="button" class="add-btn" data-id="28">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <!-- ===== SAFETY GEAR ===== -->
+        <li class="product-item" data-id="29" data-category="safety-gear" data-price="11000">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/SAFETY GEAR/Insulated Rubber Gloves.jpeg" alt="Insulated Rubber Gloves" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Safety Gear</p>
+            <h3>Insulated Rubber Gloves</h3>
+            <p class="product-desc">Hand protection for electrical work.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦11,000</strong>
+              <button type="button" class="add-btn" data-id="29">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <li class="product-item" data-id="30" data-category="safety-gear" data-price="4500">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/SAFETY GEAR/Safety Helmet.jpeg" alt="Safety Helmet" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Safety Gear</p>
+            <h3>Safety Helmet</h3>
+            <p class="product-desc">Head protection for work sites.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦4,500</strong>
+              <button type="button" class="add-btn" data-id="30">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <li class="product-item" data-id="31" data-category="safety-gear" data-price="16000">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/SAFETY GEAR/Safety Boots.jpeg" alt="Safety Boots" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Safety Gear</p>
+            <h3>Safety Boots</h3>
+            <p class="product-desc">Strong, slip-resistant work boots.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦16,000</strong>
+              <button type="button" class="add-btn" data-id="31">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+        <li class="product-item" data-id="32" data-category="safety-gear" data-price="2500">
+          <article class="product-card">
+            <figure class="product-image">
+              <img src="IMAGES/PRODUCTS/SAFETY GEAR/Safety Goggles.jpeg" alt="Safety Goggles" width="600" height="450" loading="lazy">
+            </figure>
+            <p class="product-category">Safety Gear</p>
+            <h3>Safety Goggles</h3>
+            <p class="product-desc">Protects eyes from sparks and dust.</p>
+            <footer class="product-footer">
+              <strong class="product-price">₦2,500</strong>
+              <button type="button" class="add-btn" data-id="32">Add to Cart</button>
+            </footer>
+          </article>
+        </li>
+
+      </ul>
+
+      <p class="no-results" id="noResults" hidden>No products found. Try another word or category.</p>
+    </section>
+
+  </main>
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
+
+    <header class="cart-header">
+      <h2 id="cartTitle">Your Cart <span id="drawerCount">(0)</span></h2>
+      <button type="button" class="cart-close" id="cartClose" aria-label="Close cart">✕</button>
+    </header>
+
+    <section class="cart-empty" id="cartEmpty">
+      <p class="cart-empty-icon" aria-hidden="true">🛒</p>
+      <p>Your cart is empty.</p>
+      <a href="#shop" class="btn btn-primary">Browse Tools</a>
+    </section>
+
+    <ul class="cart-items" id="cartItems"></ul>
+
+    <footer class="cart-footer" id="cartFooter">
+      <p class="cart-total">
+        <span>Subtotal</span>
+        <strong id="cartTotal">₦0</strong>
+      </p>
+      <p class="cart-note">Delivery and payment are handled at checkout.</p>
+      <button type="button" class="btn btn-primary btn-block" id="checkoutBtn">Proceed to Checkout</button>
+      <a href="#shop" class="btn btn-outline-dark btn-block">Continue Shopping</a>
+      <button type="button" class="link-btn" id="clearCartBtn">Clear cart</button>
+    </footer>
+
+  </aside>
+
+    <dialog class="checkout-dialog" id="checkoutDialog" aria-labelledby="checkoutTitle">
+
+    <header class="checkout-header">
+      <h2 id="checkoutTitle">Checkout</h2>
+      <button type="button" class="cart-close" id="checkoutClose" aria-label="Close checkout">✕</button>
+    </header>
+
+    <section class="checkout-body" id="checkoutBody">
+
+      <form class="checkout-form" id="checkoutForm" novalidate>
+
+        <fieldset id="contactSet">
+          <legend>Your details</legend>
+
+          <p class="field full">
+            <label for="coName">Full name</label>
+            <input type="text" id="coName" name="fullName" autocomplete="name" aria-describedby="co-error-fullName">
+            <small class="field-error" id="co-error-fullName"></small>
+          </p>
+
+          <p class="field">
+            <label for="coPhone">Phone number</label>
+            <input type="tel" id="coPhone" name="phone" inputmode="tel" autocomplete="tel" placeholder="e.g. 0803 123 4567" aria-describedby="co-error-phone">
+            <small class="field-error" id="co-error-phone"></small>
+          </p>
+
+          <p class="field">
+            <label for="coEmail">Email address</label>
+            <input type="email" id="coEmail" name="email" autocomplete="email" placeholder="you@example.com" aria-describedby="co-error-email">
+            <small class="field-error" id="co-error-email"></small>
+          </p>
+        </fieldset>
+
+        <fieldset id="deliverySet">
+          <legend>Delivery address</legend>
+
+          <p class="field full">
+            <label for="coStreet">Street address</label>
+            <input type="text" id="coStreet" name="street" autocomplete="street-address" placeholder="House number and street" aria-describedby="co-error-street">
+            <small class="field-error" id="co-error-street"></small>
+          </p>
+
+          <p class="field">
+            <label for="coArea">Area / City</label>
+            <input type="text" id="coArea" name="area" autocomplete="address-level2" placeholder="e.g. Bodija, Ibadan" aria-describedby="co-error-area">
+            <small class="field-error" id="co-error-area"></small>
+          </p>
+
+          <p class="field">
+            <label for="coLandmark">Nearest landmark (optional)</label>
+            <input type="text" id="coLandmark" name="landmark" placeholder="e.g. Opposite the petrol station">
+          </p>
+        </fieldset>
+
+        <fieldset class="method-set" aria-describedby="co-error-method">
+          <legend>Payment method</legend>
+
+          <label class="option-card">
+            <input type="radio" name="method" value="card">
+            <span><strong>Pay with card</strong>Fast and secure online payment with a debit or credit card.</span>
+          </label>
+
+          <label class="option-card">
+            <input type="radio" name="method" value="transfer">
+            <span><strong>Bank transfer</strong>Transfer to our account, then tell us when it is done.</span>
+          </label>
+
+          <label class="option-card">
+            <input type="radio" name="method" value="later">
+            <span><strong id="laterTitle">Pay on delivery</strong><span id="laterText">Pay when your order arrives.</span></span>
+          </label>
+
+          <small class="field-error" id="co-error-method"></small>
+        </fieldset>
+
+        <section class="pay-detail" aria-live="polite">
+          <p id="infoCard" hidden></p>
+
+          <section id="infoTransfer" hidden>
+            <p>Transfer the amount below to this account. Use your reference as the payment narration, then press the button.</p>
+            <dl class="summary-list">
+              <dt>Bank</dt><dd id="bankName"></dd>
+              <dt>Account name</dt><dd id="bankAccName"></dd>
+              <dt>Account number</dt><dd id="bankAccNo"></dd>
+              <dt>Amount</dt><dd id="bankAmount"></dd>
+              <dt>Narration</dt><dd id="bankRef"></dd>
+            </dl>
+          </section>
+
+          <p id="infoLater" hidden></p>
+        </section>
+
+        <p class="checkout-alert" id="checkoutAlert" role="alert" hidden></p>
+
+        <p class="form-actions">
+          <button type="submit" class="btn btn-primary" id="checkoutSubmit">Continue</button>
+          <button type="button" class="link-btn" id="checkoutCancel">Cancel</button>
+        </p>
+
+      </form>
+
+      <aside class="order-summary" aria-labelledby="summaryTitle">
+        <h3 id="summaryTitle">Summary</h3>
+        <ul class="summary-items" id="summaryItems"></ul>
+        <dl class="summary-totals" id="summaryTotals"></dl>
+        <p class="summary-note" id="summaryNote"></p>
+      </aside>
+
+    </section>
+
+    <article class="receipt" id="receipt" aria-labelledby="receiptTitle" hidden>
+      <p class="success-icon" aria-hidden="true">✓</p>
+      <h3 id="receiptTitle" tabindex="-1">Thank you!</h3>
+      <p id="receiptMessage"></p>
+      <p>Your reference: <strong id="receiptRef"></strong></p>
+      <dl class="summary-list" id="receiptDetails"></dl>
+      <p class="success-actions">
+        <button type="button" class="btn btn-primary" id="receiptDone">Done</button>
+        <a href="#shop" class="btn btn-outline-dark" id="receiptShop">Continue Shopping</a>
+      </p>
+    </article>
+
+  </dialog>
+
+    <p class="toast" id="toast" role="status" aria-live="polite"></p>
+
+        <section class="section" id="contact" data-nav="contact" aria-labelledby="contact-title">
+      <h2 class="section-title" id="contact-title">Contact Us</h2>
+      <p class="section-subtitle">Questions about a product, a repair or an order? Call or email us, or send a message below.</p>
+
+      <section class="contact-layout">
+
+        <section class="contact-info" aria-labelledby="contactInfoTitle">
+          <h3 id="contactInfoTitle">Talk to us directly</h3>
+          <p>Choose whichever is easiest for you. We will get back to you as soon as possible.</p>
+
+          <address class="contact-cards">
+            <a href="tel:+2340000000000" class="contact-card" id="contactPhoneLink">
+              <span class="contact-icon" aria-hidden="true">📞</span>
+              <span class="contact-text">
+                <strong>Call us</strong>
+                <span class="contact-value">+234 000 000 0000</span>
+              </span>
+            </a>
+
+            <a href="mailto:info@voltpro.com" class="contact-card" id="contactEmailLink">
+              <span class="contact-icon" aria-hidden="true">✉️</span>
+              <span class="contact-text">
+                <strong>Email us</strong>
+                <span class="contact-value">info@voltpro.com</span>
+              </span>
+            </a>
+          </address>
+        </section>
+
+        <section class="contact-form-wrap">
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <h3>Send us a message</h3>
+
+            <p class="field">
+              <label for="cfName">Full name</label>
+              <input type="text" id="cfName" name="fullName" autocomplete="name" aria-describedby="cf-error-fullName">
+              <small class="field-error" id="cf-error-fullName"></small>
+            </p>
+
+            <p class="field">
+              <label for="cfEmail">Email address</label>
+              <input type="email" id="cfEmail" name="email" autocomplete="email" placeholder="you@example.com" aria-describedby="cf-error-email">
+              <small class="field-error" id="cf-error-email"></small>
+            </p>
+
+            <p class="field">
+              <label for="cfPhone">Phone number (optional)</label>
+              <input type="tel" id="cfPhone" name="phone" inputmode="tel" autocomplete="tel" placeholder="e.g. 0803 123 4567" aria-describedby="cf-error-phone">
+              <small class="field-error" id="cf-error-phone"></small>
+            </p>
+
+            <p class="field">
+              <label for="cfSubject">Subject</label>
+              <select id="cfSubject" name="subject" aria-describedby="cf-error-subject">
+                <option value="">Select a subject</option>
+                <option value="general">General enquiry</option>
+                <option value="product">Product question</option>
+                <option value="repair">Repair or booking question</option>
+                <option value="order">Order or payment issue</option>
+                <option value="join">Join as a technician or apprentice</option>
+              </select>
+              <small class="field-error" id="cf-error-subject"></small>
+            </p>
+
+            <p class="field full">
+              <label for="cfMessage">Your message</label>
+              <textarea id="cfMessage" name="message" rows="5" maxlength="1000" placeholder="How can we help you?" aria-describedby="cf-error-message"></textarea>
+              <small class="field-error" id="cf-error-message"></small>
+            </p>
+
+            <p class="form-actions full">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+            </p>
+          </form>
+
+          <article class="booking-success" id="contactSuccess" aria-labelledby="contactSuccessTitle" hidden>
+            <p class="success-icon" aria-hidden="true">✓</p>
+            <h3 id="contactSuccessTitle" tabindex="-1">Message recorded!</h3>
+            <p>Your reference is <strong id="contactRef"></strong>.</p>
+            <dl class="summary-list" id="contactDetails"></dl>
+            <p class="success-note">To send it to our inbox right now, press the button below. It opens your email app with the message ready.</p>
+            <p class="success-actions">
+              <a href="mailto:info@voltpro.com" class="btn btn-primary" id="contactMailBtn">Send via my email app</a>
+              <button type="button" class="btn btn-outline-dark" id="contactAgainBtn">Send Another Message</button>
+            </p>
+          </article>
+
+        </section>
+      </section>
+      <!-- end of contact-layout -->
+
+    </section>
+    <!-- end of #contact section -->
+
+  </main>
+  <!-- end of main: the footer goes AFTER this line, never before it -->
+
+  <footer class="site-footer" id="footer">
+
+    <section class="footer-grid">
+
+      <section class="footer-brand" aria-label="About VoltPro">
+        <a href="#home" class="logo">Volt<span>Pro</span></a>
+        <p>Quality electrical tools and trusted appliance repair, delivered to your door.</p>
+        <p class="footer-pay">We accept card, bank transfer and pay on delivery.</p>
+        <button type="button" class="footer-btn" id="footerCartBtn">🛒 View my cart</button>
+      </section>
+
+      <nav aria-labelledby="footerQuickTitle">
+        <h2 class="footer-title" id="footerQuickTitle">Quick links</h2>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#technicians">Technicians</a></li>
+          <li><a href="#book">Book a Service</a></li>
+          <li><a href="#book" id="footerPayLink">Pay for a booking</a></li>
+          <li><a href="#contact" data-subject="join">Join our team</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-labelledby="footerCategoryTitle">
+        <h2 class="footer-title" id="footerCategoryTitle">Shop by category</h2>
+        <ul class="footer-links" id="footerCategories"></ul>
+      </nav>
+
+      <nav aria-labelledby="footerServiceTitle">
+        <h2 class="footer-title" id="footerServiceTitle">Our services</h2>
+        <ul class="footer-links" id="footerServices"></ul>
+      </nav>
+
+      <section aria-labelledby="footerContactTitle">
+        <h2 class="footer-title" id="footerContactTitle">Contact</h2>
+        <address class="footer-contact">
+          <a href="mailto:info@voltpro.com">✉️ info@voltpro.com</a>
+          <a href="tel:+2340000000000">📞 +234 000 000 0000</a>
+        </address>
+      </section>
+
+    </section>
+
+    <p class="footer-bottom">© <span id="footerYear">2026</span> VoltPro. All rights reserved.</p>
+
+  </footer>
+
+  <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">↑</a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
